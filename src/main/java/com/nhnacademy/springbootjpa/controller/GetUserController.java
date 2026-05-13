@@ -13,7 +13,7 @@ import java.util.Optional;
 @RestController
 public class GetUserController {
 
-    // TODO #1: DomainClassConverter를 이용해서 path variable로 Entity를 받음
+    // TODO #1: DomainClassConverter를 이용해서 path variable로 Entity를 받음 (리포지터리 생략기능)
     @GetMapping("/users/{id}")
     public User getById(@PathVariable("id") Optional<User> optionalUser) {
         return optionalUser.orElseThrow(() -> new ResourceNotFoundException("User not found"));
