@@ -27,6 +27,7 @@ class ItemQuerydslRepositoryImpl extends QuerydslRepositorySupport implements It
                 .where(order.orderedAt.after(orderedAt))
                 .select(item)
                 .fetch();
+
     }
 
 }
